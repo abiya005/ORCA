@@ -36,6 +36,23 @@ venv.bak/
 *.log
 backend/server.log
 
+# Large Datasets, Videos & Binary Payloads
+datasets/deepfake/
+datasets/apk_scam/*.csv
+datasets/fake_hr/fake_job_postings.csv
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.apk
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.bundle
+
 # Databases & Runtime Data
 *.sqlite
 *.sqlite3
